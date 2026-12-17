@@ -1,0 +1,14 @@
+{
+    "VOTER001": {
+        "public_key": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE0Q50rCw1vLG3f7yg5l7uvphxCE7g\nqUnkHaTGGwA5LQkpjwTrymAx5+/7NmKLQK+FCQLHgkyXO1sEHKK6F08+og==\n-----END PUBLIC KEY-----\n"
+    },
+    "VOTER002": {
+        "public_key": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEoGPEDWHEN0CNBbswge+Fucor10kE\nrBmcQ4An62ws2ZTdniM33VfY/cNfthjnJARLAbRFbH+aN+tpKMKrChk6Eg==\n-----END PUBLIC KEY-----\n"
+    },
+    "VOTER003": {
+        "public_key": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE9vdFfNBt2ueYjFuVG0fpCIgKQ6/u\nKpQqsaZx5RmxdwA4jcXW1oKXDUBPbBmDeswA+Nv0z0d2416UDR8jpiixBA==\n-----END PUBLIC KEY-----\n"
+    },
+    "VOTER004": {
+        "public_key": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE7Gvm1KPlEsJ0YpFDY6xf2GoO2c5n\n0qcwWfBb+RCsuJvE8TEtrsS8dG2bVJXKTuQx498Nk02EpQbvAjE7Xm3jvg==\n-----END PUBLIC KEY-----\n"
+    }
+}

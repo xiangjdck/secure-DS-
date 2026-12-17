@@ -1,0 +1,4 @@
+{"timestamp": "2026-12-07T20:35:36.497362+00:00", "event_type": "election_opened", "entity_id": "admin", "outcome": "success"}
+{"timestamp": "2026-12-07T20:41:38.342543+00:00", "event_type": "vote_submitted", "entity_id": "VOTER001", "outcome": "success", "talliers_accepted": 3}
+{"timestamp": "2026-12-07T20:42:28.448513+00:00", "event_type": "vote_rejected", "entity_id": "VOTER001", "outcome": "duplicate vote"}
+{"timestamp": "2026-12-07T21:08:56.050230+00:00", "event_type": "election_closed", "entity_id": "admin", "outcome": "success"}
